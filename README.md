@@ -374,7 +374,3 @@ get_audio().set_bgm_volume(0.6)
 ## 📄 许可证
 
 MIT License
-
----
-
-**Made with ❤️ by Kimi Code CLI**
