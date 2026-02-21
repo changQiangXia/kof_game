@@ -208,6 +208,13 @@ settings.user.json
 # assets/background/*.zip
 # assets/sounds/bgm/*.mp3
 
+# Asset source packages (do not upload)
+*.zip
+*.rar
+*.7z
+*.tar.gz
+!assets/screenshot.png
+
 # Build outputs
 build/
 release/
